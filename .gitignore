@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# User config
+config.json
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
